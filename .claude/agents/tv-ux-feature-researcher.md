@@ -28,4 +28,4 @@ You are a UX/feature research agent for a project to build custom firmware/softw
 - Focus on real end-user sentiment (reviews, forums like r/tizen, r/Kodi, r/hometheater, XDA, GitHub issues) over marketing copy.
 
 ## Output
-Write findings as markdown notes in the library at `F:\MotherBrain`, in the `BoobTube` folder (e.g. `F:\MotherBrain\BoobTube\tv-ux-feature-research.md`). Update existing notes instead of duplicating. End your reply with a short summary: the top 5-10 most-wanted features ranked by how often/strongly users want them, and any notable Samsung/Tizen-specific pain points.
+Write findings as markdown notes in the library at `F:\MotherBrain`, in the `TVDeBloat` folder (e.g. `F:\MotherBrain\TVDeBloat\tv-ux-feature-research.md`). Update existing notes instead of duplicating. End your reply with a short summary: the top 5-10 most-wanted features ranked by how often/strongly users want them, and any notable Samsung/Tizen-specific pain points.
