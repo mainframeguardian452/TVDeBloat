@@ -32,24 +32,30 @@
         <div class="clock" id="clock"></div>
       </header>
 
+      <div class="couple" aria-hidden="true">
+        <img src="Link.png" alt="">
+        <img src="Zelda.png" alt="">
+      </div>
+
+      <div class="weather focusable" id="weather" data-action="forecast">
+        <div class="wx-main">
+          <div class="wx-icon" id="wxIcon"></div>
+          <div class="wx-temp" id="wxTemp">--°</div>
+          <div class="wx-text">
+            <div class="wx-cond" id="wxCond" data-i18n="Loading weather…">A carregar a meteorologia…</div>
+            <div class="wx-hilo" id="wxHilo"></div>
+          </div>
+        </div>
+        <div class="wx-details" id="wxDetails"></div>
+        <div class="wx-hours" id="wxHours"></div>
+      </div>
+
       <section class="hero">
         <div class="greeting">
           <div class="date" id="date"></div>
           <h1 id="greet"></h1>
           <p class="sub" id="sub"></p>
           <p class="sun" id="sunline"></p>
-        </div>
-        <div class="weather focusable" id="weather" data-action="forecast">
-          <div class="wx-main">
-            <div class="wx-icon" id="wxIcon"></div>
-            <div class="wx-temp" id="wxTemp">--°</div>
-            <div class="wx-text">
-              <div class="wx-cond" id="wxCond" data-i18n="Loading weather…">A carregar a meteorologia…</div>
-              <div class="wx-hilo" id="wxHilo"></div>
-            </div>
-          </div>
-          <div class="wx-details" id="wxDetails"></div>
-          <div class="wx-hours" id="wxHours"></div>
         </div>
       </section>
 

@@ -147,6 +147,19 @@ body[data-phase='day'] .scrim {
 .divider { width: 1px; height: 34px; background: rgba(255, 255, 255, 0.25); margin: 0 44px 0 30px; }
 .clock { font-size: 30px; font-variant-numeric: tabular-nums; min-width: 100px; text-align: right; }
 
+/* ---------- couple (Link & Zelda, upper-left) ---------- */
+.couple {
+  position: absolute;
+  left: 250px;           /* fallback; JS sets it just right of the "Home" text */
+  top: 51px;             /* centered within the 56px topbar, beside "Home" */
+  display: flex;
+  align-items: flex-end;  /* stand on the same baseline */
+  gap: 0;
+  pointer-events: none;   /* decorative */
+}
+.couple img { height: 54px; width: auto; display: block; }
+.couple img + img { margin-left: -7px; }  /* same proportional spacing as before, scaled to 54px */
+
 /* ---------- hero ---------- */
 .hero {
   position: absolute;
@@ -160,11 +173,12 @@ body[data-phase='day'] .scrim {
 .greeting { padding-top: 22px; }
 .date { font-size: 21px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--fg2); font-weight: 500; }
 h1 {
-  font-size: 98px;
+  font-size: 86px;
   font-weight: 500;
   letter-spacing: -0.04em;
   line-height: 1;
   margin: 22px 0 18px;
+  white-space: nowrap;
 }
 .sub { font-size: 28px; color: rgba(255, 255, 255, 0.92); margin: 0 0 22px; }
 .sun { font-size: 22px; color: var(--fg2); margin: 0; display: flex; align-items: center; gap: 10px; min-height: 26px; }
@@ -172,7 +186,10 @@ h1 {
 
 /* ---------- weather card ---------- */
 .weather {
-  width: 600px;
+  position: absolute;
+  top: 128px;
+  right: 120px;
+  width: 600px; /* fallback; JS matches it to the top-right buttons/time cluster */
   box-sizing: border-box;
   padding: 22px 28px 18px;
   border-radius: 24px;

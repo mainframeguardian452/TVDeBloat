@@ -81,11 +81,22 @@
     evening: 'Settle in. The evening is yours.', night: 'Late one? Keep it cosy.' };
 
   // ---------- rendering ----------
+  function sizeWeather() {
+    var acts = document.querySelector('.actions'), clk = $('clock'), wx = $('weather');
+    if (!acts || !clk || !wx) return;
+    // Match the card to the top-right cluster: buttons' left edge .. clock's right edge.
+    var w = (clk.offsetLeft + clk.offsetWidth) - acts.offsetLeft;
+    if (w > 0) wx.style.width = w + 'px';
+
+    var brand = document.querySelector('.brand'), couple = document.querySelector('.couple');
+    if (brand && couple) couple.style.left = (120 + brand.offsetLeft + brand.offsetWidth + 24) + 'px';
+  }
+
   function renderClock(now) {
     $('clock').textContent = fmtTime(now);
     $('date').textContent = dateFmt.format(now);
     var p = period(now.getHours());
-    $('greet').textContent = tr('Good ' + p + '.');
+    $('greet').textContent = tr('Good ' + p + '.').replace(/\.\s*$/, ', Mr. and Mrs. Hyrule.');
 
     var sub = tr(FALLBACK[p]);
     if (weather) {
@@ -106,6 +117,7 @@
     $('sunline').innerHTML = line;
 
     if (!$('ambient').hidden) renderAmbient(now);
+    sizeWeather();
   }
 
   function renderWeather() {
